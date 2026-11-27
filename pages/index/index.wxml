@@ -16,7 +16,7 @@
     <input
       class="input"
       type="digit"
-      placeholder="如亏损20%请输入 -20"
+      placeholder="如亏损20%请输入 20"
       value="{{B}}"
       bindinput="onInputB"
     />

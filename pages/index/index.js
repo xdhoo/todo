@@ -90,7 +90,7 @@ Page({
     const { A, B, C } = this.data;
 
     const a = Number(A);
-    const bPercent = Number(B);
+    const bPercent = Number(-B);
     const c = Number(C);
 
     // 基础校验
