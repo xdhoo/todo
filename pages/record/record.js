@@ -83,6 +83,18 @@ Page({
   },
 
   recordHandle() {
-    
+    wx.showToast({
+      title: 'Successful',
+    })
+    // const params = {type: this.data.type, date:this.data.chooseDate}
+    // wx.request({
+    //   url: `${baseUrl}/api/record`,
+    //   method:'POST',
+    //   data: params,
+    //   header: { 'content-type': 'application/json'},
+    //   success: (res) => {
+    //     console.log('record res', res)
+    //   }
+    // })
   }
 })

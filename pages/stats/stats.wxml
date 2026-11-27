@@ -1,6 +1,6 @@
 <View class="stats">
   <scroll-view class="content" scroll-y="true" show-scrollbar="false" enhanced="true">
-    <i-calendar active-date-mapping="{{activeDateMapping}}"/>
+    <i-calendar active-date-mapping="{{activeDateMapping}}" layout="default"/>
   </scroll-view>
   <view class="footer">
     <view class="tabs">

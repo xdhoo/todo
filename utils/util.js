@@ -38,6 +38,50 @@ const generatorDayList = (start, end) => {
   return dayList
 }
 
+const generatorMonth = (month) => {
+  const startOfMonth = dayjs(month).startOf('month')
+  const endOfMonth = dayjs(month).endOf('month')
+
+  const monthCalendar = []
+  let week= []
+  for (let i = 0; i < startOfMonth.day(); i++) {
+    week.push(null)
+  }
+
+  for (
+    let _date = startOfMonth;
+    _date.isBefore(endOfMonth) || _date.isSame(endOfMonth);
+    _date = _date.add(1, 'day')
+  ) {
+    week.push(_date)
+    if (week.length === 7) {
+      monthCalendar.push(week)
+      week = []
+    }
+  }
+
+  while (week.length < 7) {
+    week.push(null)
+  }
+
+  monthCalendar.push(week)
+
+  return monthCalendar
+}
+
+
+const generatorMonthList = (start, end) => {
+  let min = dayjs(start).set('date', 1)
+  const max = dayjs(end).set('month', 11).set('date', 2)
+  const monthList = []
+  while (min.isBefore(max)) {
+    monthList.push(min)
+    min = min.add(1, 'month')
+  }
+  console.log('month list', monthList)
+  return monthList
+}
+
 const transActiveMapping = (list) => {
   const activeMapping = {}
   list.forEach((item) => {
@@ -71,7 +115,9 @@ const generatorDateList = (start, end) => {
 
 module.exports = {
   formatTime: formatTime,
+  generatorMonth,
   generatorDayList,
+  generatorMonthList,
   transActiveMapping,
   generatorDateList
 }

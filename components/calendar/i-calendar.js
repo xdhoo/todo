@@ -9,6 +9,10 @@ Component({
     activeDateMapping: {
       type: Object,
       default: {}
+    },
+    layout: {
+      type: String,
+      default: 'default'
     }
   },
 
@@ -16,7 +20,8 @@ Component({
    * 组件的初始数据
    */
   data: {
-    dayList: util.generatorDayList('2024-01-01','2025-12-31')
+    dayList: util.generatorDayList('2024-01-01','2025-12-31'),
+    monthList: util.generatorMonthList('2024-01-01', new Date())
   },
 
   /**

@@ -1,6 +1,14 @@
 /* components/i-calendar.wxss */
 .calendar {
-  width: 90vw;
+  /* width: 90vw; */
+}
+
+.calendar-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-row-gap: 10rpx;
+  grid-column-gap: 10rpx;
+  margin: 0 auto;
 }
 .row {
   width: 90vw;

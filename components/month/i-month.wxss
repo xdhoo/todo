@@ -1,0 +1,36 @@
+/* components/month/i-month.wxss */
+
+.i-month {
+}
+
+.week {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.cell {
+  width: 24rpx;
+  height:24rpx;
+  background-color: #e7e7e7;
+  border: 4rpx solid #fff;
+  border-radius: 8rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cell.empty {
+  background-color: transparent;
+}
+
+.cell.swim {
+  background-color: #1eadb5;
+}
+
+.cell.tennis {
+  background-color: #53b51e;
+}
+.icon {
+  width: 20rpx;
+  height: 20rpx;
+}

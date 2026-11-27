@@ -1,0 +1,9 @@
+<!--components/month/i-month.wxml-->
+<view class="i-month">
+  <view class="week" wx:for="{{weeks}}" wx:for-item="week" wx:for-index="index" wx:key="index">
+    <view class="cell {{!day && 'empty'}}" wx:for="{{week}}" wx:for-item="day" wx:for-index="{{index}}" wx:key="index">
+      <!-- <image class="icon" src="../../assets/swim.svg" wx:if="{{activeDateMapping[day.$y][day.$M][day.$D] === 'swim'}}"/> -->
+      <!-- <image class="icon" src="../../assets/tennis.svg" wx:if="{{activeDateMapping[day.$y][day.$M][day.$D] === 'tennis'}}"/> -->
+    </view>
+  </view>
+</view>

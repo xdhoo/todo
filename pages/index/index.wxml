@@ -1,4 +1,42 @@
 <!--index.wxml-->
 <view class="container">
-  
+  <view class="form-item">
+    <text class="label">当前持仓</text>
+    <input
+      class="input"
+      type="digit"
+      placeholder="请输入当前持仓市值"
+      value="{{A}}"
+      bindinput="onInputA"
+    />
+  </view>
+
+  <view class="form-item">
+    <text class="label">当前亏损比例（%）</text>
+    <input
+      class="input"
+      type="digit"
+      placeholder="如亏损20%请输入 -20"
+      value="{{B}}"
+      bindinput="onInputB"
+    />
+  </view>
+
+  <view class="form-item">
+    <text class="label">加仓</text>
+    <input
+      class="input"
+      type="digit"
+      placeholder="请输入加仓金额"
+      value="{{C}}"
+      bindinput="onInputC"
+    />
+  </view>
+
+  <button class="calc-btn" type="primary" bindtap="onCalculate">计算</button>
+
+  <view class="result" wx:if="{{hasResult}}">
+    <text class="result-label">加仓后亏损比例：</text>
+    <text class="result-value">{{resultText}}</text>
+  </view>
 </view>
